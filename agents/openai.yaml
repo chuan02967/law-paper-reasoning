@@ -1,4 +1,4 @@
 interface:
   display_name: "法学论文论证与写作"
-  short_description: "法学文献综述、规范论证、章节起草与逻辑审稿"
-  default_prompt: "请使用 $law-paper-reasoning，依据我提供的材料分析文献综述及法律论证链条，并按要求起草、重写或审稿。"
+  short_description: "文献综述、规范论证、学术表达与逻辑审稿"
+  default_prompt: "请使用 $law-paper-reasoning，依据我提供的材料分析文献综述及法律论证链条，并按要求起草、逐句润色、重写或审稿。"
