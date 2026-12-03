@@ -1,4 +1,4 @@
 interface:
   display_name: "法学论文论证与写作"
   short_description: "文献综述、规范论证、学术表达与逻辑审稿"
-  default_prompt: "请使用 $law-paper-reasoning，依据我提供的材料分析文献综述及法律论证链条，并按要求起草、逐句润色、重写或审稿。"
+  default_prompt: "请使用 $law-paper-reasoning，依据我提供的材料分析文献综述及法律论证链条，并按要求起草、逐句润色、重写或审稿。凡生成中文法学学术文字，务必同时应用references/05_法学论文语言表达规范.md的适用规则，尤其先识别真实逻辑关系再决定是否使用连接词。"
